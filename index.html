@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080d1b">
-<title>Reto del Día | Desafía tu mente</title>
+<title>Reto Perú | Desafía tu mente</title>
 <meta name="description" content="Compite gratis en retos diarios de memoria, velocidad, precisión y reflejos. ¡Demuestra tu habilidad y sube en el ranking del Perú!">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -12,17 +12,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>.ok{display:flex;gap:10px;align-items:flex-start;font-weight:600;font-size:13px;line-height:1.45;margin-top:12px;cursor:pointer}.ok input{width:22px;height:22px;min-height:22px;flex:none;margin:1px 0 0;accent-color:#4f8cff}#fErr{color:#ff9aa2;min-height:1.2em;margin:8px 0 0}h1 .flag{display:inline-block;width:.95em;height:.63em;vertical-align:.02em;margin-left:.12em;border-radius:3px;box-shadow:0 3px 10px rgba(0,0,0,.35)}.kick{margin:6px 0 0;font:400 clamp(20px,4.6vw,26px)/1.1 "Lilita One",sans-serif;letter-spacing:.5px;color:#ffda83}#pvCode{margin-top:4px;color:#ffda83;letter-spacing:.5px}</style>
 </head>
 <body>
 <div class="band"><div class="wrap">
   <header>
-    <h1>Reto del Día</h1>
-    <p class="sub">7 juegos de destreza, uno para cada día de la semana. El mismo reto para todo el Perú.</p>
+    <h1>Reto Perú <svg class="flag" viewBox="0 0 30 20" role="img" aria-label="Bandera del Perú"><rect width="30" height="20" rx="2" fill="#fff"/><rect width="10" height="20" fill="#d91023"/><rect x="20" width="10" height="20" fill="#d91023"/><rect width="30" height="20" rx="2" fill="none" stroke="rgba(0,0,0,.25)"/></svg></h1>
+    <p class="kick">Reto del día</p>
+    <p class="sub">El reto diario de destreza de todo el Perú. 7 juegos, uno para cada día de la semana.</p>
   </header>
 
   <section class="card" id="prof">
     <div id="profView" class="me" hidden>
-      <div><b id="pvName"></b><div class="small" id="pvPlace"></div></div>
+      <div><b id="pvName"></b><div class="small" id="pvPlace"></div><div class="small" id="pvCode"></div></div>
       <button class="btn alt" id="bEdit" style="flex:0 0 auto;padding:0 18px">Editar</button>
     </div>
     <form id="profForm">
@@ -33,6 +35,10 @@
       <select id="fReg" required></select>
       <label for="fDis">Distrito</label>
       <input id="fDis" maxlength="40" required placeholder="Ej.: Parcona">
+      <label for="fTel">WhatsApp (opcional, para avisarte si ganas)</label>
+      <input id="fTel" type="tel" inputmode="numeric" maxlength="9" placeholder="9XXXXXXXX" autocomplete="tel-national">
+      <label class="ok"><input type="checkbox" id="fOk"><span>Acepto que el organizador de Reto Perú use este número solo para contactarme si gano un premio. Mi número no se publica y puedo borrarlo cuando quiera desde "Editar".</span></label>
+      <p class="small" id="fErr" role="alert"></p>
       <div class="btns"><button class="btn" type="submit">Guardar</button></div>
     </form>
   </section>
@@ -91,9 +97,10 @@
       <li>Un intento oficial por persona al día, en el juego que toque ese día. La práctica no cuenta.</li>
       <li>Gana el mayor puntaje del periodo en cada juego; en empate, quien lo logró primero.</li>
       <li>Puntajes imposibles o cuentas duplicadas quedan descalificados.</li>
+      <li>Si dejas tu WhatsApp, solo lo ve el organizador para avisarte si ganas. Nunca aparece en la tabla.</li>
     </ol>
   </section>
-  <footer class="small" style="text-align:center;padding:6px 8px 18px;line-height:1.7">RETO DEL DÍA · Desafía tu mente, supera tu marca.<br>Participación gratuita. Los premios y condiciones se anunciarán oficialmente.</footer>
+  <footer class="small" style="text-align:center;padding:6px 8px 18px;line-height:1.7">RETO PERÚ · Desafía tu mente, supera tu marca.<br>Participación gratuita. Los premios y condiciones se anunciarán oficialmente.</footer>
 </div></div>
 
 <div id="res" role="dialog" aria-modal="true" aria-labelledby="rt">
