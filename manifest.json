@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "Reto del Día",
+  "short_name": "Reto del Día",
+  "description": "Retos diarios de habilidad, memoria y velocidad.",
+  "lang": "es-PE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080d1b",
+  "theme_color": "#080d1b",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
