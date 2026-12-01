@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "Reto del Día",
-  "short_name": "Reto del Día",
+  "name": "Reto Perú",
+  "short_name": "Reto Perú",
   "description": "Retos diarios de habilidad, memoria y velocidad.",
   "lang": "es-PE",
   "start_url": "./",
